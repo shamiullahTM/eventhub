@@ -42,7 +42,7 @@ async function bookEvent(page) {
 
   // Capture title before navigating away
   const eventTitle = (await firstCard.locator('h3').textContent())?.trim() ?? '';
-  console.log(`Booking event: "${eventTitle}"`);
+  console.log(`Booking event1: "${eventTitle}"`);
 
   await firstCard.getByTestId('book-now-btn').click();
   await expect(page).toHaveURL(/\/events\/\d+/);
